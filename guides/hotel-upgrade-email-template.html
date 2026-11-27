@@ -14,6 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/flow.js" defer></script>
+<script src="/assets/subscriptions.js" defer></script>
+<script src="/assets/free-template.js" defer></script>
 
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-H8G7MYD59K"></script>
@@ -59,6 +62,20 @@
 </header>
 <main id="main-content"><article class="guide-body"><p class="eyebrow">Hotel request guide</p><h1>Hotel upgrade email template and examples</h1><p class="byline">By <a href="/about">Raphael L.</a> · Reviewed 10 September 2026</p>
 <p>Use these examples freely. Replace every bracketed field, check the booking facts and ask the hotel to confirm any additional charge before changing the reservation.</p>
+<h2 id="build-your-email">Build your email free</h2>
+<p>Add your booking details to fill in the wording. The email is built in your browser; your booking details are not sent to StayHustler.</p>
+<form class="form-card" id="free-template-form" novalidate>
+<div class="form-grid">
+<div class="form-group"><label for="free-template-hotel">Hotel name</label><input id="free-template-hotel" name="hotel" type="text" required maxlength="120" autocomplete="off"></div>
+<div class="form-group"><label for="free-template-room">Room type booked</label><input id="free-template-room" name="room" type="text" required maxlength="80" placeholder="Deluxe King room" autocomplete="off"></div>
+<div class="form-group"><label for="free-template-check-in">Check-in</label><input id="free-template-check-in" name="checkIn" type="date" required></div>
+<div class="form-group"><label for="free-template-check-out">Check-out</label><input id="free-template-check-out" name="checkOut" type="date" required></div>
+<div class="form-group"><label for="free-template-name">Your name (optional)</label><input id="free-template-name" name="name" type="text" maxlength="80" autocomplete="name"></div>
+<div class="form-group"><label for="free-template-variant">What to ask for</label><select id="free-template-variant" name="variant"><option value="complimentary">A complimentary upgrade</option><option value="paid">Upgrade options and their price</option></select></div>
+</div>
+<div class="cta-section"><button type="submit" class="btn-primary">Build my email</button></div>
+</form>
+<div class="article-example" id="free-template-result" hidden><h2>Your email</h2><p><strong id="free-template-subject"></strong></p><p id="free-template-body"></p><button type="button" class="outline-btn" id="free-template-copy">Copy email</button><p id="free-template-copied" role="status"></p><h3>Hotel request tips for your next stay</h3><p>Get practical advice on upgrades, late checkout and hotel benefits by email.</p><form class="newsletter-form" data-subscribe-source="guide-email-template" data-subscribe-message="free-template-message"><label class="sr-only" for="free-template-email">Email address for hotel tips</label><input id="free-template-email" type="email" name="email" placeholder="Your email address" required maxlength="254" autocomplete="email"><button type="submit" class="btn-primary">Send me hotel tips</button></form><p id="free-template-message" role="status"></p><p class="field-hint">Unsubscribe at any time. <a href="/privacy">Privacy policy</a></p></div>
 <div class="article-example"><h2>Complimentary-upgrade enquiry</h2><p><strong>Subject: Room upgrade enquiry for [Check-in Date]</strong></p><p>Hello,
 
 Reservation: [Confirmation Number]
@@ -78,7 +95,7 @@ Could you let me know whether a higher room category is available for my stay fr
 Thank you,
 [Your Name]</p></div>
 <h2>How to customise the template</h2><ul><li>Use the hotel and room names exactly as they appear on the confirmation.</li><li>Say whether you are asking only about a complimentary change or are open to hearing a price.</li><li>Mention a programme tier only when it applies to this booking and property.</li><li>Keep one main request. Extra background rarely makes the booking easier to understand.</li></ul>
-<h2>Before sending</h2><p>Read the email as a request, not a demand. Remove anything untrue, add the reservation number and use a contact method associated with the hotel or booking. The hotel decides what it can offer.</p><aside class="guide-cta"><h2>Want this tailored to your booking?</h2><p>Get a personalised email, three timing tips and a reception script for your stay.</p><a class="btn-primary" href="/booking?request=upgrade">Tailor this to my stay</a><p class="guide-cta-trust">$7 USD. One payment. No subscription. You send the request; your hotel confirms what’s possible.</p></aside></article></main>
+<h2>Before sending</h2><p>Read the email as a request, not a demand. Remove anything untrue, add the reservation number and use a contact method associated with the hotel or booking. The hotel decides what it can offer.</p><aside class="guide-cta"><h2>Want this tailored to your booking?</h2><p>Get a personalised email, three timing tips and a reception script for your stay.</p><a class="btn-primary" href="/booking?request=upgrade">Tailor this to my stay</a><p class="guide-cta-trust">$7 USD. One payment. No subscription. You send the request; your hotel confirms what’s possible.</p></aside><aside class="guide-cta" id="partner-links" hidden><h2>Planning your next stay?</h2><ul></ul><p class="guide-cta-trust">StayHustler may earn a commission if you book through these links, at no extra cost to you.</p></aside></article></main>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-top">
